@@ -24,7 +24,8 @@ Otherwise, the line is overwritten.
 <img src="https://github.com/lfteixeira996/A-FRONTEND-API-FOR-TEST-PROCEDURES-IN-EMBEDDED-SYSTEMS/blob/master/Architecture/geral_charts/writeConstructor.png"/>
 </p>
 
-Some text explaining the method
+The writeConstructor function will write information using writeInFile function but,
+before, will check if the same information was already written. 
 
 ***
 ## Check if Exists method
@@ -33,7 +34,7 @@ Some text explaining the method
 <img src="https://github.com/lfteixeira996/A-FRONTEND-API-FOR-TEST-PROCEDURES-IN-EMBEDDED-SYSTEMS/blob/master/Architecture/geral_charts/checkIfExists.png"/>
 </p>
 
-Some text explaining the method
+The function checkIfExists will analyse a file with intention to check if a message exists or not in that file. If the message is already in the file, nothing is done otherwise, the information is written using writeInFile function. 
 
 ***
 
