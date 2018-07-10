@@ -67,6 +67,6 @@ Some text explaining the method
 <img src="https://github.com/lfteixeira996/A-FRONTEND-API-FOR-TEST-PROCEDURES-IN-EMBEDDED-SYSTEMS/blob/master/Architecture/K2Java/updateClassName.png"/>
 </p>
 
-Some text explaining the method
+The function builds a lookup that corresponds to the class declaration in the java template file, build a message that is the new class declaration according with the name of the current test and finally, since in this case the line should be overwritten, call the writeInFile function with update parameter set to False.
 
 ***
